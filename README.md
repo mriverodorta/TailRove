@@ -1,3 +1,15 @@
+# TailRove has moved
+
+[**Visit the current Mac project**](https://github.com/TailRove/TailRove) · [Download the latest release](https://github.com/TailRove/TailRove/releases/latest) · [Setup guide](https://tailrove.com/#install)
+
+This repository stays online for automatic updates. Version 1.10.3 is the final release at this address. Please use the [organization repository](https://github.com/TailRove/TailRove/issues) for new issues.
+
+- **TailRove 1.8.0 through 1.10.2** — Choose **TailRove → Check for Updates…** to install 1.10.3. Reopen the app and check again for the newest version.
+- **TailRove 1.10.3 or later** — The app checks the organization repository automatically.
+- **TailRemote Client 1.7.2 or earlier** — Use the [manual installation guide](https://tailrove.com/#install).
+
+---
+
 # TailRove
 
 [Download for Mac](https://tailrove.com/#install) · [What’s new in 1.10.3](CHANGELOG.md) · [Feature tour](https://tailrove.com/) · [GitHub releases](https://github.com/TailRove/TailRove/releases/latest)
